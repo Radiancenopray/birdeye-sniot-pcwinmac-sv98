@@ -1,4 +1,4 @@
-# 
+# Free birdeye sniper bot plugins for Mac OS | Elite birdeye sniper bot plugins for PC Windows. Featuring fast execution and volume analysis — optimized for maximum performance on every platform.
 
 
 
